@@ -1,0 +1,107 @@
+{
+    "name": "Arpit Tiwari",
+    "title": "Sr. Data Scientist (LLM Engineer)",
+    "contact": {
+      "email": "arpitbittu143@gmail.com",
+      "phone": "+91 79056 55394",
+      "linkedin": "https://linkedin.com/in/arpit-tiwari-4a5538190",
+      "nationality": "Indian"
+    },
+    "profile": "Senior Data Scientist with 4.8 years of experience, including 2+ years specializing in Generative AI and agentic systems. Architected and deployed multi-agent frameworks for audit readiness and automated underwriting. Built scalable GenAI workflows for finance operations. Experienced with LangChain, LangGraph, CrewAI, MCP, ChromaDB, Streamlit, Docker, GraphRAG, and Azure OCR. Tech lead at Turing, mentoring talent, leading cross-functional teams, and contributing to GenAI interviews. Twice awarded 'Turing Hero of the Month'.",
+    "experience": [
+      {
+        "role": "Sr. Data Scientist (LLM Engineer)",
+        "company": "Turing",
+        "location": "Remote",
+        "start_date": "2024-05",
+        "end_date": "Present",
+        "highlights": [
+          "CMS/FDA Audit Agent: Built AI agent to simplify inspection workflows, boosting productivity by 30%.",
+          "Underwriting AI Engine: Automated document analysis for policy underwriting, improving efficiency by 45%.",
+          "Backgrounder Generator & Email Responder: Automated client pre-call summaries and personalized responses.",
+          "Training LLMs and AGI: Led LLM fine-tuning, dataset creation, and error analysis with a 4-member team.",
+          "GenAI Interview Panel: Conducted interviews on Prompt Engineering, RAG, LangChain, and Data Science."
+        ],
+        "tools": ["LangChain", "LangGraph", "CrewAI", "ChromaDB", "Docker", "Azure OCR", "Streamlit", "GPT-4.0", "GraphRAG", "Neo4j", "CosmosDB"]
+      },
+      {
+        "role": "GenAI Freelancer (AI Trainer)",
+        "company": "NepoWorks",
+        "location": "Kanpur, India",
+        "start_date": "2024-07",
+        "end_date": "2024-11",
+        "highlights": [
+          "Led a 5-member team delivering LLM training tasks, profitable from day 1 with zero investment.",
+          "Trained team members in Python and problem-solving.",
+          "Handled task distribution, tracking, and client updates."
+        ]
+      },
+      {
+        "role": "Data Scientist",
+        "company": "Sigmoid Analytics",
+        "start_date": "2021-01",
+        "end_date": "2024-05",
+        "highlights": [
+          "Built GenAI+OCR bot for a US company to extract valid/invalid charges from invoices.",
+          "Developed marketing analytics chatbot for consulting firm integrating Google Analytics.",
+          "Created MMX and MTA solutions for multinational consumer goods company.",
+          "Refactored 100+ R scripts into Python.",
+          "Mentored juniors in Generative AI and contributed to L&D initiatives."
+        ]
+      }
+    ],
+    "education": [
+      {
+        "degree": "B.Tech in Computer Science",
+        "institution": "Indian Institute of Information Technology Vadodara",
+        "year": "2017–2021",
+        "grade": "7.49/10"
+      },
+      {
+        "qualification": "12th (PCM)",
+        "year": "2016",
+        "grade": "91%"
+      },
+      {
+        "qualification": "10th (PCM)",
+        "year": "2014",
+        "grade": "90.5%"
+      }
+    ],
+    "skills": {
+      "prompt_engineering": ["One/Few-shot", "Chain-of-thought", "ReAct", "Multi-Turn Prompting", "Role-based", "Agentic prompting"],
+      "generative_ai_llm": ["GAN", "Transformers", "Vectorizer", "Embeddings"],
+      "ocr": ["Azure Form Recognizer", "Azure AI Vision", "Tesseract", "PyMuPDF"],
+      "machine_learning": ["Supervised", "Unsupervised"],
+      "databases": ["Neo4j", "MySQL", "CosmosDB", "PineconeDB", "ChromaDB", "ElasticSearch"],
+      "containerization": ["Docker", "Kubernetes"],
+      "rag": ["GraphRAG", "SelfRAG", "CRAG", "AdaptiveRAG", "Agentic RAG"],
+      "system_design": ["High-level and Low-level design"],
+      "agentic_systems": ["AI Agents", "Multi-Agent Framework", "CrewAI", "LangGraph", "LangChain"],
+      "deep_learning": ["ANN", "CNN", "RNN", "Transformers", "NLP"],
+      "languages": ["Python", "SQL", "PySpark", "JavaScript"],
+      "others": ["MCP", "FastAPI", "Streamlit", "GitHub", "Team Leadership"]
+    },
+    "certifications": [
+      "Vector Databases: Embeddings to Applications",
+      "ChatGPT Prompt Engineering for Developers",
+      "Multi AI Agent Systems with CrewAI",
+      "Knowledge Graphs for RAG",
+      "Master LangChain Build #16 AI Apps",
+      "AI Agents in LangGraph",
+      "MCP: Build Rich-Context AI Apps with Anthropic"
+    ],
+    "awards": [
+      "Q4 2021 - Brilliant Beginner Award @ Sigmoid",
+      "Q4 2024 - Turing Hero of the Month @ Turing",
+      "Q1 2025 - Turing Apollo Hero of the Month @ Turing"
+    ],
+    "achievements": [
+      "Interview Panelist at Turing for LLM and GenAI roles.",
+      "Youngest Tech-Talk speaker at Sigmoid and community contributor.",
+      "Solved 1000+ LeetCode problems in DSA and 1000+ challenges on Hackerrank.",
+      "Mentored 50+ students in Data Science and Generative AI.",
+      "Founding Member of Turing’s GenAI Knowledge Sharing Initiative."
+    ]
+  }
+  
