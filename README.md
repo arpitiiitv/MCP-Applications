@@ -33,7 +33,7 @@ The **Model Context Protocol (MCP)** is an open standard that enables AI assista
 
 A comprehensive MCP server providing detailed information about Arpit Tiwari's professional profile, including:
 
-- **Professional Experience**: Current role at Turing as Sr. Data Scientist (LLM Engineer)
+- **Professional Experience**: Senior AI Engineer, currently at Turing
 - **Technical Expertise**: Specialization in Generative AI, LangChain, LangGraph, CrewAI
 - **Educational Background**: B.Tech in Computer Science from IIIT Vadodara
 - **Skills & Certifications**: Comprehensive technical skills and professional certifications
