@@ -5,7 +5,7 @@
 [![MCP](https://img.shields.io/badge/MCP-1.15.0-orange.svg)](https://modelcontextprotocol.io)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-A comprehensive **Model Context Protocol (MCP) server** that provides detailed information about **Arpit Tiwari**, a Senior Data Scientist specializing in Generative AI and LLM Engineering. This server enables Claude Desktop and other MCP clients to access Arpit's professional profile, experience, skills, and achievements.
+A comprehensive **Model Context Protocol (MCP) server** that provides detailed information about **Arpit Tiwari**, a Senior AI Engineer specializing in agentic AI, LLM systems and RAG. This server enables Claude Desktop and other MCP clients to access Arpit's professional profile, experience, skills, and achievements.
 
 ## 📋 Table of Contents
 
@@ -24,7 +24,7 @@ A comprehensive **Model Context Protocol (MCP) server** that provides detailed i
 
 This MCP server serves as a comprehensive knowledge base about **Arpit Tiwari**, providing:
 
-- **Professional Experience**: Current role at Turing as Sr. Data Scientist (LLM Engineer)
+- **Professional Experience**: Senior AI Engineer, currently at Turing
 - **Technical Expertise**: Specialization in Generative AI, LangChain, LangGraph, CrewAI, and more
 - **Educational Background**: B.Tech in Computer Science from IIIT Vadodara
 - **Skills & Certifications**: Comprehensive list of technical skills and professional certifications
@@ -256,13 +256,12 @@ Returns comprehensive profile data about Arpit Tiwari in JSON format.
 ```json
 {
   "name": "Arpit Tiwari",
-  "title": "Sr. Data Scientist (LLM Engineer)",
+  "title": "Senior AI Engineer",
   "contact": {
     "email": "arpitbittu143@gmail.com",
-    "phone": "+91 79056 55394",
     "linkedin": "https://linkedin.com/in/arpit-tiwari-4a5538190"
   },
-  "profile": "Senior Data Scientist with 4.8 years of experience...",
+  "profile": "Senior AI Engineer with 5+ years of experience...",
   "experience": [...],
   "skills": {...},
   "certifications": [...],
@@ -305,7 +304,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 **Arpit Tiwari**
 - 📧 Email: [arpitbittu143@gmail.com](mailto:arpitbittu143@gmail.com)
 - 💼 LinkedIn: [arpit-tiwari-4a5538190](https://linkedin.com/in/arpit-tiwari-4a5538190)
-- 📱 Phone: +91 79056 55394
 
 ## 🙏 Acknowledgments
 
