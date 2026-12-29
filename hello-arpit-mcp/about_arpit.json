@@ -1,16 +1,15 @@
 {
     "name": "Arpit Tiwari",
-    "title": "Sr. Data Scientist (LLM Engineer)",
+    "title": "Senior AI Engineer",
     "contact": {
       "email": "arpitbittu143@gmail.com",
-      "phone": "+91 79056 55394",
       "linkedin": "https://linkedin.com/in/arpit-tiwari-4a5538190",
       "nationality": "Indian"
     },
-    "profile": "Senior Data Scientist with 4.8 years of experience, including 2+ years specializing in Generative AI and agentic systems. Architected and deployed multi-agent frameworks for audit readiness and automated underwriting. Built scalable GenAI workflows for finance operations. Experienced with LangChain, LangGraph, CrewAI, MCP, ChromaDB, Streamlit, Docker, GraphRAG, and Azure OCR. Tech lead at Turing, mentoring talent, leading cross-functional teams, and contributing to GenAI interviews. Twice awarded 'Turing Hero of the Month'.",
+    "profile": "Senior AI Engineer with 5+ years of experience building production AI systems, including 3+ years in generative AI, agentic workflows and RAG. Designs and deploys LangGraph-based multi-agent systems for healthcare, insurance and enterprise automation, from client discovery through Azure deployment. Experienced in LLM evaluation (RAGAS, DeepEval), observability (LangSmith, OpenTelemetry) and enterprise governance. Claude Certified Architect – Foundations. Twice recognized as Turing Hero of the Month.",
     "experience": [
       {
-        "role": "Sr. Data Scientist (LLM Engineer)",
+        "role": "AI Engineer",
         "company": "Turing",
         "location": "Remote",
         "start_date": "2024-05",
@@ -83,6 +82,7 @@
       "others": ["MCP", "FastAPI", "Streamlit", "GitHub", "Team Leadership"]
     },
     "certifications": [
+      "Claude Certified Architect – Foundations (Anthropic)",
       "Vector Databases: Embeddings to Applications",
       "ChatGPT Prompt Engineering for Developers",
       "Multi AI Agent Systems with CrewAI",
@@ -93,8 +93,7 @@
     ],
     "awards": [
       "Q4 2021 - Brilliant Beginner Award @ Sigmoid",
-      "Q4 2024 - Turing Hero of the Month @ Turing",
-      "Q1 2025 - Turing Apollo Hero of the Month @ Turing"
+      "Turing Hero of the Month (twice) @ Turing"
     ],
     "achievements": [
       "Interview Panelist at Turing for LLM and GenAI roles.",
